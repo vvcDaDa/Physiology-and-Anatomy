@@ -4,7 +4,7 @@
 <linearGradient id="blue" x2=".7" y2=".8"><stop stop-color="#325aad"/><stop offset=".45" stop-color="#96baff"/><stop offset="1" stop-color="#426acc"/></linearGradient>
 <pattern id="h" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path stroke="#682542" stroke-width=".85" d="M0 0V4"/></pattern>
 </defs>
-<g fill="none" stroke="#8aa9eb" stroke-width=".8"><circle cx="244" cy="165" r="133" stroke-dasharray="4 5"/><circle cx="244" cy="165" r="112"/><path d="M18 164h450M245 12v296" opacity=".48"/></g>
+<g fill="none" stroke="#91bcf9" stroke-width=".9" opacity=".7"><circle cx="244" cy="165" r="133" stroke-dasharray="4 5"/><circle cx="244" cy="165" r="112" fill="#ccedff" fill-opacity=".075"/><circle cx="244" cy="165" r="142" stroke-dasharray="1 8" stroke-width="4"/><path d="M18 164h450M245 12v296" opacity=".48"/></g>
 <g transform="rotate(-12 240 160)" stroke="#583656" stroke-linejoin="round" stroke-width="1.65" fill="url(#red)">
 <path fill="url(#blue)" stroke="#304985" d="M151 149Q148 113 163 108L166 48Q180 43 196 52L190 103Q221 120 197 169Z"/>
 <path d="M206 134Q180 95 214 65Q217 57 206 30L223 24L234 55L243 52L247 19L264 21L260 53L270 57L287 32L302 42L286 66Q315 84 300 147L273 147Q283 84 246 96Q227 99 245 135Z"/>
@@ -23,6 +23,6 @@
 <path stroke="#5169aa" d="M261 200Q236 203 212 184M266 232L230 227L205 213M164 168L188 163L205 166M258 178L238 173L229 161"/>
 <path stroke="#fff" stroke-width="3" opacity=".55" d="M208 102Q201 79 228 68M245 64L263 64M264 114Q267 98 305 96M178 59L176 96M181 122L161 131M192 184Q203 195 212 197M289 155Q303 158 308 177"/>
 </g></g>
-<g stroke="#6284ce" stroke-width="1" fill="none"><path d="M237 64L333 35H403M172 108L111 75H47M297 223L360 252H435M190 210L118 243H53"/></g>
+<g stroke="#a8caff" stroke-width="1" fill="none"><path d="M237 64L333 35H403M172 108L111 75H47M297 223L360 252H435M190 210L118 243H53"/></g>
 <g fill="#3860be" stroke="white" stroke-width="1.6"><circle cx="237" cy="64" r="4"/><circle cx="172" cy="108" r="4"/><circle cx="297" cy="223" r="4"/><circle cx="190" cy="210" r="4"/></g>
-<g fill="#506fa9" font-size="12" font-family="Arial" letter-spacing="1"><text x="337" y="28">AORTA</text><text x="47" y="68">SVC</text><text x="365" y="245">LV</text><text x="53" y="236">RV</text></g></svg>
+<g fill="#d0eaff" font-size="12" font-family="Arial" letter-spacing="1"><text x="337" y="28">AORTA</text><text x="47" y="68">SVC</text><text x="365" y="245">LV</text><text x="53" y="236">RV</text></g></svg>

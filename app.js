@@ -1,3 +1,8 @@
+function icon(i){
+ const d=['M5 4h14v17H5z M9 2h6v5H9z M9 13l2 2 4-4','M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14','M5 3h14v18l-7-4-7 4z M12 7v4 M12 13v.5','M3 11a9 9 0 1 1 2 7 M3 5v6h6 M12 7v6l3 2','M12 3a9 9 0 1 0 .01 0 M12 11v5 M12 7v.5','M3 4h7v7H3z M14 4h7v7h-7z M3 15h7v6H3z M14 15h7v6h-7z','M13 2c1 6-4 7-3 11-2 0-3-2-3-4-7 9 2 15 8 12 6-2 6-10 1-14q0 3-2 4c2-5-1-9-1-9z']
+ return `<svg width="${i>4?22:18}" height="${i>4?22:18}" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="${d[i]}"/></svg>`
+}
+document.querySelector('.about').insertAdjacentHTML('afterbegin',icon(4))
 const $=s=>document.querySelector(s), main=$('main'), modal=$('dialog')
 const types=['单项选择','填空题','名词解释','简答题'],counts=[10,6,15,8],points=[1,2,2,6]
 const chapters='全部章节 绪论 细胞的基本功能 血液 血液循环 呼吸 消化与吸收 能量代谢与体温 尿的生成与排出 感觉器官 神经生理 骨与关节 肌学 消化系统 呼吸系统 泌尿系统 心血管 眼 耳 中枢神经 周围神经'.split(' ')
@@ -33,7 +38,7 @@ function info(){popup('资料与组卷说明',`<p>本题库面向 2026 秋季《
 function go(v,k=-1){
  if(run&&!run.end&&run!==state.current&&!confirm('退出后本次专项练习不保留，确认退出？'))return
  view=v;run=null;filter={t:k,c:0,s:-1,text:''}
- $('nav').innerHTML=['模拟考试','题库练习','错题本','考试记录'].map((s,i)=>`<button class="${i===v?'active':''}" onclick="go(${i})">${s}</button>`).join('')
+ $('nav').innerHTML=['模拟考试','题库练习','错题本','考试记录'].map((s,i)=>`<button class="${i===v?'active':''}" onclick="go(${i})">${icon(i)}${s}</button>`).join('')
  if(!v)home();else if(v===3)historyPage();else library()
  window.scrollTo(0,0)
 }
@@ -46,10 +51,10 @@ const picks=[
 function focusQ(i){let x=Q.find(x=>x.q.startsWith(picks[i][1]));popup(picks[i][0],`<p class="muted">${picks[i][2]}</p><p>${x.q}</p><details><summary>查看参考答案</summary>${solution(x)}</details><div class="space">${btn('练习本题','modal.close();start(['+x.id+'])','primary')}</div>`)}
 function home(){
  const icons=['M5 5h14v14H5z M8 12l3 3 5-6','M4 20l5-1L20 8l-5-5L4 14z M13 5l5 5','M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14','M6 2h9l4 4v16H5V2z M9 11h6M9 15h5']
- main.innerHTML=`<section class="hero"><img src="heart.svg" alt="心脏结构示意图"><div class="tag">2026 秋季 · 电医期末复习</div><h1>人体解剖学与生理学</h1><div class="stats"><span>全卷 39 题</span><span>满分 100 分</span><span>不限时</span></div>
+ main.innerHTML=`<section class="hero"><svg class="trace" viewBox="0 0 1110 316" preserveAspectRatio="none" fill="none"><path d="M410 202H504l12-10 9 10h21l10-37 12 74 12-53 10 16h18q14-19 29 0h54m231 0h37l9-11 9 11h16l9-36 11 70 11-47 8 13h24q12-16 22 0h40" stroke="#7be9ff" stroke-width="1.6" opacity=".45"/></svg><img src="heart.svg?v=2" alt="心脏结构示意图"><div class="tag">2026 秋季 · 电医期末复习</div><h1>人体解剖学与生理学</h1><div class="stats"><span>全卷 39 题</span><span>满分 100 分</span><span>不限时</span></div>
  <div class="actions">${state.current?btn('继续答题 · '+Object.keys(state.current.answers).length+'/39','resume()','primary'):''}${btn('随机组卷　→','start(null,false)',state.current?'':'primary')}${btn('2025 回忆卷','start(null,true)')}</div></section>
- <div class="grid"><section class="card"><div class="line"><h2>试卷结构</h2><button class="link" onclick="go(1)">全部 ${Q.length} 题　›</button></div><div class="list">${types.map((name,i)=>`<button class="item" onclick="go(1,${i})"><span class="ico i${i}"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="${icons[i]}"/></svg></span><b>${name}</b><small>${counts[i]} 题 × ${points[i]} 分</small><span style="width:50px;text-align:right">${counts[i]*points[i]} 分</span><span class="arrow">›</span></button>`).join('')}</div></section>
- <section class="card"><div class="line"><h2>重点预测</h2><button class="link" onclick="info()">预测依据　›</button></div><div class="list">${picks.map(([name],i)=>`<button class="item pred" onclick="focusQ(${i})"><span class="num">0${i+1}</span><b>${name}</b><span class="pill ${i<3?'hot':''}">${i===1||i===3?'解剖学':'生理学'}</span><span class="arrow">›</span></button>`).join('')}</div></section></div><footer>基于课程课件与 2025 秋季回忆卷整理 · 预测题仅供复习</footer>`
+ <div class="grid"><section class="card"><div class="line"><h2>${icon(5)}试卷结构</h2><button class="link" onclick="go(1)">全部 ${Q.length} 题　›</button></div><div class="list">${types.map((name,i)=>`<button class="item" onclick="go(1,${i})"><span class="ico i${i}"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="${icons[i]}"/></svg></span><b>${name}</b><small>${counts[i]} 题 × ${points[i]} 分</small><span style="width:50px;text-align:right">${counts[i]*points[i]} 分</span><span class="arrow">›</span></button>`).join('')}</div></section>
+ <section class="card"><div class="line"><h2>${icon(6)}重点预测</h2><button class="link" onclick="info()">预测依据　›</button></div><div class="list">${picks.map(([name],i)=>`<button class="item pred" onclick="focusQ(${i})"><span class="num">0${i+1}</span><b>${name}</b><span class="pill ${i!==1&&i!==3?'hot':''}">${i===1||i===3?'解剖学':'生理学'}</span><span class="arrow">›</span></button>`).join('')}</div></section></div><footer>基于课程课件与 2025 秋季回忆卷整理 · 预测题仅供复习</footer>`
 }
 function solution(x){return `<div class="answer"><b>参考答案</b><p>${x.a.replace(/([②③④⑤])/g,'\n$1')}</p>${x.why||''}<div class="muted space">${x.c>10?'解剖学':'生理学'} · ${chapters[x.c]} · ${sources[x.s]}</div></div>`}
 function library(){
