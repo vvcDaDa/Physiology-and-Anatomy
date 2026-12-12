@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 320">
+<defs>
+<linearGradient id="red" x2=".9" y2=".4"><stop stop-color="#d35460"/><stop offset=".4" stop-color="#ffaba1"/><stop offset="1" stop-color="#ed6169"/></linearGradient>
+<linearGradient id="blue" x2=".7" y2=".8"><stop stop-color="#325aad"/><stop offset=".45" stop-color="#96baff"/><stop offset="1" stop-color="#426acc"/></linearGradient>
+<pattern id="h" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path stroke="#682542" stroke-width=".85" d="M0 0V4"/></pattern>
+</defs>
+<g fill="none" stroke="#8aa9eb" stroke-width=".8"><circle cx="244" cy="165" r="133" stroke-dasharray="4 5"/><circle cx="244" cy="165" r="112"/><path d="M18 164h450M245 12v296" opacity=".48"/></g>
+<g transform="rotate(-12 240 160)" stroke="#583656" stroke-linejoin="round" stroke-width="1.65" fill="url(#red)">
+<path fill="url(#blue)" stroke="#304985" d="M151 149Q148 113 163 108L166 48Q180 43 196 52L190 103Q221 120 197 169Z"/>
+<path d="M206 134Q180 95 214 65Q217 57 206 30L223 24L234 55L243 52L247 19L264 21L260 53L270 57L287 32L302 42L286 66Q315 84 300 147L273 147Q283 84 246 96Q227 99 245 135Z"/>
+<path fill="url(#h)" opacity=".52" stroke="none" d="M206 134Q180 95 214 65L231 53Q191 95 230 131ZM250 90Q296 75 285 145L273 147Q283 84 246 96Q227 99 245 135Z"/>
+<path d="M280 145Q307 124 332 128L334 143L306 150L335 156L332 172L292 165Z"/>
+<path fill="url(#blue)" stroke="#304985" d="M193 148Q245 135 248 110Q251 85 321 88L322 112Q285 108 276 139L246 172Z"/>
+<path d="M174 132C212 105 225 152 254 143C311 121 327 173 324 224C322 260 326 295 301 300C270 307 167 246 146 207Q120 158 174 132Z"/>
+<path d="M165 106C196 101 216 128 210 145Q199 155 190 143Q167 148 159 170L144 184C132 172 135 117 165 106Z"/>
+<path d="M280 119C293 115 309 121 314 144L298 139L285 148L268 141Z"/>
+<g fill="url(#h)" stroke="none" opacity=".62"><path d="M137 176Q151 213 198 230Q279 279 321 275Q319 314 271 294Q142 235 137 176Z"/><path d="M248 147Q274 153 288 212T311 275Q275 232 265 191Z"/><path d="M145 181Q128 114 176 106Q147 119 165 159Z"/></g>
+<g fill="none" stroke-linecap="round">
+<path stroke="#a03952" stroke-width="7" d="M237 142C284 170 252 195 292 249L304 278M207 142Q150 159 151 192"/>
+<path stroke="#ffbbb0" stroke-width="3" d="M237 142C284 170 252 195 292 249L304 278M207 142Q150 159 151 192"/>
+<path stroke="#a43c53" stroke-width="2.4" d="M264 175Q299 174 310 202M285 179L301 162M275 224L249 212L226 188M254 214L225 217L208 209M287 243L272 259L251 251M294 188L294 205L309 230M158 174L197 167L217 176M177 171L174 203"/>
+<path stroke="#3b589e" stroke-width="4" d="M245 156Q259 164 260 202Q261 231 284 253M193 148L162 169L158 191"/>
+<path stroke="#5169aa" d="M261 200Q236 203 212 184M266 232L230 227L205 213M164 168L188 163L205 166M258 178L238 173L229 161"/>
+<path stroke="#fff" stroke-width="3" opacity=".55" d="M208 102Q201 79 228 68M245 64L263 64M264 114Q267 98 305 96M178 59L176 96M181 122L161 131M192 184Q203 195 212 197M289 155Q303 158 308 177"/>
+</g></g>
+<g stroke="#6284ce" stroke-width="1" fill="none"><path d="M237 64L333 35H403M172 108L111 75H47M297 223L360 252H435M190 210L118 243H53"/></g>
+<g fill="#3860be" stroke="white" stroke-width="1.6"><circle cx="237" cy="64" r="4"/><circle cx="172" cy="108" r="4"/><circle cx="297" cy="223" r="4"/><circle cx="190" cy="210" r="4"/></g>
+<g fill="#506fa9" font-size="12" font-family="Arial" letter-spacing="1"><text x="337" y="28">AORTA</text><text x="47" y="68">SVC</text><text x="365" y="245">LV</text><text x="53" y="236">RV</text></g></svg>
