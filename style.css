@@ -46,3 +46,11 @@ summary{cursor:pointer;color:#3958bc}
 @media(max-width:600px){nav button{font-size:14px;gap:5px}.hero{padding:22px 18px;border-radius:18px}.hero img{width:44%;top:0;right:-7%;height:auto}.hero h1{font-size:clamp(19px,5.7vw,29px);letter-spacing:0;margin:12px 0 16px}.hero .tag{font-size:11px;letter-spacing:1px}.hero .btn{font-size:14px;padding:10px 15px}.grid .card{padding:18px 16px 10px}.grid h2{font-size:18px;gap:7px}.pred b{font-size:14px}.item{min-height:66px;padding:10px 0}.pred{min-height:56px}.list{margin-top:12px}.about{font-size:13px}.hero .actions{gap:9px}.hero .stats{font-size:13px}.stats span+span{line-height:1.2}.grid .link{font-size:13px}.test .question{padding:17px}.opt{padding:12px}footer{font-size:12px}}
 @media(max-width:390px){nav svg{display:none}.hero img{right:-8%}.hero .btn{padding:10px 12px}.item{gap:8px}}
 
+
+.structure small{display:block;font-size:13px;line-height:1.55;font-weight:400;margin-top:3px}
+.subtotal{color:#3958b8;background:#f0f4ff;border-radius:8px;padding:3px 10px;font-weight:bold;font-size:14px}
+.breakdown{display:flex;justify-content:space-between;margin-top:12px;background:#f4f7ff;padding:8px;border-radius:9px}
+.breakdown small{font-size:13px}
+.grid .pred{min-height:64px}
+.filters select{min-width:0}
+@media(max-width:520px){.structure small{font-size:12px}.subtotal{font-size:13px;padding:3px 6px}.grid .ico{width:32px;height:36px}.grid .item{gap:7px}.filters select{flex:1 1 42%}.test .card{min-width:0}}
